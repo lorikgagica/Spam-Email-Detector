@@ -77,4 +77,4 @@ MIT License — free for learning, teaching, and commercial use.
 
 --- 
 
-**This project is perfect for hands-on NLP, ML, and Python experience with real-world SMS data.**
+**This project is perfect for hands-on NLP, ML, and Python experience with real-world email data.**
